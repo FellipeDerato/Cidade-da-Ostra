@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 535eb9025da37cc469a5345de85fd49c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - ObjectsRT: {instanceID: 0}
+  - RippleShader: {fileID: 4800000, guid: fe3fdf6a723988a4aa1221c22d5c206b, type: 3}
+  - AddShader: {fileID: 4800000, guid: e58f78710ad58df458a246804b26b7f6, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
